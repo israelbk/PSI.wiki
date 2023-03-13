@@ -53,9 +53,7 @@ expose the options in the action button:
 
 ### psi matrix
 
-#### data block
-
-##### data-block-view-mode.tsx
+#### data-block-view-mode.tsx
 
 <img width="513" alt="image" src="https://user-images.githubusercontent.com/62999161/224813891-8a6cb1e6-88af-48c3-a541-ab17900a2433.png">
 
